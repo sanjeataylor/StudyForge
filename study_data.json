@@ -1,0 +1,30 @@
+{
+    "subjects": [
+        "Computer Science",
+        "Mathematics",
+        "English"
+    ],
+    "flashcards": [
+        {
+            "subject": "Computer Science",
+            "question": "What does CPU stand for?",
+            "answer": "Central Processing Unit"
+        },
+        {
+            "subject": "Computer Science",
+            "question": "What is a variable?",
+            "answer": "A named storage location for data"
+        },
+        {
+            "subject": "Mathematics",
+            "question": "What is 12 multiplied by 8?",
+            "answer": "96"
+        },
+        {
+            "subject": "English",
+            "question": "What is a synonym?",
+            "answer": "A word with a similar meaning"
+        }
+    ],
+    "history": []
+}

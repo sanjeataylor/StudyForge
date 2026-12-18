@@ -1,0 +1,151 @@
+:root {
+    --navy: #142B4A;
+    --blue: #2878D0;
+    --blue-dark: #1D5FA8;
+    --ice: #EAF3FC;
+    --background: #F5F8FC;
+    --white: #FFFFFF;
+    --text: #26364A;
+    --muted: #718096;
+    --border: #DCE5EF;
+    --green: #16845B;
+}
+
+.stApp {
+    background: var(--background);
+    color: var(--text);
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+header[data-testid="stHeader"] {
+    background: transparent;
+}
+
+.block-container {
+    max-width: 1150px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+h1, h2, h3 {
+    color: var(--navy) !important;
+    font-weight: 700 !important;
+}
+
+p, label, li {
+    color: var(--text);
+}
+
+[data-testid="stSidebar"] {
+    background: var(--navy);
+}
+
+[data-testid="stSidebar"] * {
+    color: var(--white);
+}
+
+[data-testid="stSidebar"] [data-testid="stMetricValue"] {
+    color: var(--white);
+}
+
+.stButton > button {
+    background: var(--blue);
+    color: var(--white);
+    border: none;
+    border-radius: 9px;
+    padding: 0.6rem 1.1rem;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.stButton > button:hover {
+    background: var(--blue-dark);
+    color: var(--white);
+    border: none;
+}
+
+.stTextInput input,
+.stTextArea textarea,
+.stNumberInput input {
+    background: var(--white);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+[data-baseweb="select"] > div {
+    background: var(--white);
+    border-color: var(--border);
+    border-radius: 8px;
+}
+
+[data-testid="stMetric"] {
+    background: var(--white);
+    border: 1px solid var(--border);
+    padding: 1.1rem;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(20, 43, 74, 0.04);
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--muted);
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--navy);
+}
+
+.study-banner {
+    background: linear-gradient(120deg, #142B4A, #2878D0);
+    padding: 2rem;
+    border-radius: 18px;
+    color: white;
+    margin-bottom: 1.5rem;
+}
+
+.study-banner h1 {
+    color: white !important;
+    margin-bottom: 0.5rem;
+}
+
+.study-banner p {
+    color: #EAF3FC;
+    margin-bottom: 0;
+}
+
+.info-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    padding: 1.2rem;
+    border-radius: 14px;
+    margin-bottom: 1rem;
+}
+
+.info-card h3 {
+    margin-top: 0;
+}
+
+div[data-testid="stProgressBar"] > div > div {
+    background-color: var(--blue);
+}
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 12px;
+    border-bottom: 1px solid var(--border);
+}
+
+.stTabs [data-baseweb="tab"] {
+    color: var(--muted);
+}
+
+.stTabs [aria-selected="true"] {
+    color: var(--blue) !important;
+}
+
+.stAlert {
+    border-radius: 10px;
+}
+
+hr {
+    border-color: var(--border);
+}
